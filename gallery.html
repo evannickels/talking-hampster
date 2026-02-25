@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gallery — Sir Squeaksalot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="ham-badge" aria-hidden="true">🐹</div>
+      <div>
+        <div class="brand-title">Sir Squeaksalot</div>
+        <div class="brand-subtitle">A visual journey of fluff</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="chat.html">Chat</a>
+      <a class="nav-link active" href="gallery.html">Gallery</a>
+      <a class="nav-link" href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1 class="h1">Gallery</h1>
+      <p class="muted">
+        These are “hamster moments” generated with pure HTML/CSS. No images required.
+        (You can replace these with real pictures later.)
+      </p>
+
+      <div class="gallery">
+        <figure class="tile">
+          <div class="tile-art art-1">🥜</div>
+          <figcaption>Contemplating the peanut economy</figcaption>
+        </figure>
+        <figure class="tile">
+          <div class="tile-art art-2">🛞</div>
+          <figcaption>Training for the Wheel Olympics</figcaption>
+        </figure>
+        <figure class="tile">
+          <div class="tile-art art-3">🧠</div>
+          <figcaption>Thinking thoughts (rare)</figcaption>
+        </figure>
+        <figure class="tile">
+          <div class="tile-art art-4">🧀</div>
+          <figcaption>Investigating forbidden cheese rumors</figcaption>
+        </figure>
+        <figure class="tile">
+          <div class="tile-art art-5">🌙</div>
+          <figcaption>Night shift: dramatic staring</figcaption>
+        </figure>
+        <figure class="tile">
+          <div class="tile-art art-6">📦</div>
+          <figcaption>Cardboard kingdom patrol</figcaption>
+        </figure>
+      </div>
+
+      <div class="card inset">
+        <h2 class="h2">Want real photos?</h2>
+        <p class="muted">
+          Drop hamster images into a folder named <code>images</code>, then replace the emoji tiles
+          with <code>&lt;img src="images/yourfile.jpg"&gt;</code>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Warning: excessive cuteness. © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

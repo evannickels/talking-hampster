@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chat — Sir Squeaksalot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="ham-badge" aria-hidden="true">🐹</div>
+      <div>
+        <div class="brand-title">Sir Squeaksalot</div>
+        <div class="brand-subtitle">Talking hamster • Certified cutie</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link active" href="chat.html">Chat</a>
+      <a class="nav-link" href="gallery.html">Gallery</a>
+      <a class="nav-link" href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="chat-top">
+        <div>
+          <h1 class="h1">Chat with Sir Squeaksalot</h1>
+          <p class="muted">He replies based on mood. Be nice. He is small but dramatic.</p>
+        </div>
+
+        <div class="controls">
+          <label class="select-wrap">
+            <span class="label">Mood</span>
+            <select id="moodSelect" class="select">
+              <option value="sweet">Sweet</option>
+              <option value="sassy">Sassy</option>
+              <option value="wise">Wise</option>
+            </select>
+          </label>
+
+          <label class="toggle">
+            <input id="ttsToggle" type="checkbox" />
+            <span class="toggle-ui"></span>
+            <span class="toggle-text">Voice</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="chat-window" id="chatWindow" aria-live="polite"></div>
+
+      <div class="quick-replies" aria-label="Quick replies">
+        <button class="chip" type="button" data-quick="What are you doing?">What are you doing?</button>
+        <button class="chip" type="button" data-quick="Give me advice.">Give me advice.</button>
+        <button class="chip" type="button" data-quick="Tell me a fun fact.">Fun fact</button>
+        <button class="chip" type="button" data-quick="Do you like humans?">Do you like humans?</button>
+      </div>
+
+      <form class="chat-form" id="chatForm">
+        <input
+          class="chat-input"
+          id="chatInput"
+          type="text"
+          placeholder="Type something… (example: 'hello' or 'i need motivation')"
+          autocomplete="off"
+          required
+        />
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Pro tip: if he gets sassy, offer snacks. © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

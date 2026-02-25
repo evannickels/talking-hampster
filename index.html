@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sir Squeaksalot — Talking Hamster</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="A cozy little website about a hamster who can talk." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="ham-badge" aria-hidden="true">🐹</div>
+      <div>
+        <div class="brand-title">Sir Squeaksalot</div>
+        <div class="brand-subtitle">Professional snacker • Semi-telepathic • 100% fluff</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="nav-link active" href="index.html">Home</a>
+      <a class="nav-link" href="chat.html">Chat</a>
+      <a class="nav-link" href="gallery.html">Gallery</a>
+      <a class="nav-link" href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <div class="hero-left">
+        <h1 class="h1">Meet the hamster who talks back.</h1>
+        <p class="lead">
+          Sir Squeaksalot is a tiny round philosopher with big opinions about sunflower seeds,
+          bedtime, and why humans open fridges without offering snacks.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="chat.html">Start Chatting</a>
+          <a class="btn" href="gallery.html">See the Gallery</a>
+        </div>
+
+        <div class="pill-row">
+          <span class="pill">✨ Mood-based replies</span>
+          <span class="pill">🔊 Optional voice</span>
+          <span class="pill">🧠 Surprisingly wise</span>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="ham-card">
+          <div class="ham-face" aria-hidden="true">
+            <div class="ear ear-left"></div>
+            <div class="ear ear-right"></div>
+            <div class="face">
+              <div class="eye eye-left"></div>
+              <div class="eye eye-right"></div>
+              <div class="nose"></div>
+              <div class="cheek cheek-left"></div>
+              <div class="cheek cheek-right"></div>
+            </div>
+          </div>
+
+          <div class="ham-quote">
+            <div class="quote-mark">“</div>
+            <p id="homeQuote">I have never met a problem that couldn’t be improved by a snack.</p>
+            <div class="quote-author">— Sir Squeaksalot</div>
+          </div>
+
+          <button class="btn tiny" id="newQuoteBtn" type="button">New Quote</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-3">
+      <article class="card">
+        <h2 class="h2">What he can do</h2>
+        <ul class="list">
+          <li>Chat like a tiny roommate</li>
+          <li>Switch moods (sweet / sassy / wise)</li>
+          <li>Speak out loud (optional)</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2 class="h2">His daily schedule</h2>
+        <ol class="list">
+          <li>Snack</li>
+          <li>Nap</li>
+          <li>Snack (important)</li>
+          <li>Gym (wheel)</li>
+          <li>Nap (deluxe)</li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h2 class="h2">Most asked question</h2>
+        <p class="muted">
+          “Why do you stare at the wall for 10 minutes?”
+        </p>
+        <p><strong>Answer:</strong> “I’m listening to the vibrations of destiny. Also maybe crumbs.”</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with 🥜 and questionable squeaks. © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
